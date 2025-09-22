@@ -1,3 +1,4 @@
+
 //const validacion = /^[0-9]+[+\-*/]{1}[0-9]+$/;
 
 const validacion = /^[0-9+\-*/()]+$/;
