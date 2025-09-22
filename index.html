@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="public/css/b5.css">
+    <link rel="stylesheet" href="public/css/main.css">
+    <script src="public/js/popper.js"></script>
+    <script src="public/js/b5.js"></script>
+    <script src="public/js/leaderline.js"></script>
+    <title>Document</title>
+
+<style>
+    #contenido_arbol {
+        position: relative;
+        min-height: 400px;
+    }
+    .nodo {
+        width: 150px;
+        height: 60px;
+    }
+</style>
+
+</head>
+  <body>
+    <div class="container mt-4">
+      <div class="row">
+        <div class="col-md-6 text-center">
+          <h1 class="mt-5 text-success">Árbol de Expresiones</h1>
+        </div>
+
+        <div class="col-md-6">
+          <label for="expressionInput" class="fs-4">
+            Ingrese una expresión matemática simple.
+          </label>
+          <input type="text" class="form-control fs-5" id="expressionInput" placeholder="Ejemplo: (3+5)*2"/>
+          <button id="generateTreeBtn" class="btn btn-success mt-2 w-100 fs-5">
+            Generar Árbol
+          </button>
+        </div>
+      </div>
+
+      <!-- Aquí se dibuja el árbol -->
+      <div class="mt-5 text-center">
+        <div id="expressionTree"></div>
+      </div>
+
+      <!-- Recorridos -->
+      <div class="mt-5">
+        <h3 class="text-secondary">Recorridos del Árbol</h3>
+        <p id="preorden" class="fs-5 text-dark"></p>
+        <p id="inorden" class="fs-5 text-dark"></p>
+        <p id="postorden" class="fs-5 text-dark"></p>
+      </div>
+    </div>
+
+    <script src="./public/js/index.js"></script>
+  </body>
+</html>
